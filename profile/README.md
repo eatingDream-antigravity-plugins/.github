@@ -21,12 +21,12 @@ Each plugin is a single Rust binary with a compact sidebar panel. Together they 
 
 ## Shared Toolkit & Companion
 
-- **[Panel Kit](https://github.com/eatingDream-antigravity-plugins/panel-kit)** (`panel-kit`) — The small bridge, Lucid Indigo dark-first theme, and build setup these plugins use to ship sidebar panels under 64 KiB.
+- **[Panel Kit](https://github.com/eatingDream-antigravity-plugins/panel-kit)** (`panel-kit`) — The small bridge, Lucid Indigo dark-first theme, and build setup these plugins use to ship sidebar panels within the SEP-1865 10 MiB HTML resource limit.
 - **[AI Digest](https://github.com/eatingDream/ai-digest)** — Turns ~155 open AI sources into a bilingual (EN / 简体中文) daily and weekly briefing at **[ai.dreamsi.cc](https://ai.dreamsi.cc)**.
 
 ## How They're Built
 
 - **Single native binaries**: Compiled Rust tools for macOS and Linux with no runtime interpreter dependencies.
-- **Compact dark-first panels**: Single-file Lucid Indigo UIs under 64 KiB with strict offline CSP and live EN / 简体中文 switching.
+- **Compact dark-first panels**: Single-file Lucid Indigo UIs with strict offline CSP and live EN / 简体中文 switching.
 - **Local-first by default**: No telemetry, read-only access to local state, loopback-only relays, and owner-only config files.
 - **Built for agents too**: Every repo ships `llms.txt`, `docs/ai-guide.md`, and an installable skill (`npx skills add eatingDream-antigravity-plugins/<repo>`).
