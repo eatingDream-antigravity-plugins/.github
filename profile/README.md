@@ -19,9 +19,10 @@ Each plugin is a single Rust binary with a compact sidebar panel. Together they 
 | **Remote Cast** | [`remote-cast`](https://github.com/eatingDream-antigravity-plugins/remote-cast) | Streams a Chrome tab into the Antigravity sidebar so you can watch and steer what an agent is doing — click, type, and switch tabs. | [Site](https://remotecast.eatingdream.dev) · [Releases](https://github.com/eatingDream-antigravity-plugins/remote-cast/releases) |
 | **Colab Deck** | [`colab-deck`](https://github.com/eatingDream-antigravity-plugins/colab-deck) | Starts, watches, and stops Google Colab sessions, forwards ports, and deploys GGUF models with auto-stop and spending limits. | [Site](https://colabdeck.eatingdream.dev) · [Releases](https://github.com/eatingDream-antigravity-plugins/colab-deck/releases) |
 
-## Shared Toolkit & Companion
+## Shared Toolkit & Companions
 
 - **[Panel Kit](https://github.com/eatingDream-antigravity-plugins/panel-kit)** (`panel-kit`) — The small bridge, Lucid Indigo dark-first theme, and build setup these plugins use to ship sidebar panels within the SEP-1865 10 MiB HTML resource limit.
+- **[MacDischarge](https://github.com/eatingDream/mac-discharge)** — Native Swift + C Apple Silicon battery utility with a privilege-separated root SMC daemon, `[min% ~ max%]` range cycling, charge limits, `45 °C` thermal cutoff, and live clamshell sleep coexistence alongside **Clam Guard**.
 - **[AI Digest](https://github.com/eatingDream/ai-digest)** — Turns ~155 open AI sources into a bilingual (EN / 简体中文) daily and weekly briefing at **[ai.dreamsi.cc](https://ai.dreamsi.cc)**.
 
 ## How They're Built
