@@ -23,7 +23,7 @@ Each plugin is a single Rust binary with a compact sidebar panel. Together they 
 
 - **[Panel Kit](https://github.com/eatingDream-antigravity-plugins/panel-kit)** (`panel-kit`) — The small bridge, Lucid Indigo dark-first theme, and build setup these plugins use to ship sidebar panels within the SEP-1865 10 MiB HTML resource limit.
 - **[MacDischarge](https://github.com/eatingDream/mac-discharge)** — Native Swift + C Apple Silicon battery utility with a privilege-separated root SMC daemon, `[min% ~ max%]` range cycling, charge limits, `45 °C` thermal cutoff, and live clamshell sleep coexistence alongside **Clam Guard**.
-- **[AI Digest](https://github.com/eatingDream/ai-digest)** — Turns ~155 open AI sources into a bilingual (EN / 简体中文) daily and weekly briefing at **[ai.dreamsi.cc](https://ai.dreamsi.cc)**.
+- **[AI Digest](https://github.com/eatingDream/ai-digest)** — Turns 200+ open AI sources into a bilingual (EN / 简体中文) daily and weekly briefing at **[ai.dreamsi.cc](https://ai.dreamsi.cc)**.
 
 ## How They're Built
 
